@@ -1,0 +1,1 @@
+A page describing the plugin API as well as how to develop plugins.
