@@ -49,12 +49,8 @@ returns
 ##List plugins
 Get a list of all plugins in the plugin repository.
 
-###Parameters
- * `?v={version}`, lists all plugins compatible with the Hadouken version specified
-
 ###Example
 `GET /plugins`
-`GET /plugins?v=1.2.3`
 
 returns
 ```json
@@ -62,10 +58,37 @@ returns
   {
     "id": "core.web",
     "version": "1.2.3",
-    "url": "https://url-to-pplugin-package",
+    "url": "https://url-to-plugin-package.com",
     "author": "Viktor Elofsson <name@domain.com>",
     "homepage": "http://www.vktr.se",
     "description": "Short description of the plugin",
   }
 ]
+```
+
+##Plugin details
+
+Get details about a specific plugin in the plugin repository.
+
+###Example
+`GET /plugins/core.web`
+
+returns
+```json
+{
+  "id": "core.web",
+  "author": "Viktor Elofsson <name@domain.com>",
+  "homepage": "http://www.vktr.se",
+  "description": "Short description of plugin.",
+  "releases":
+  [
+    "version": "1.2.3",
+    "url": "https://url-to-plugin-package.com",
+    "changelog": "Markdown changelog",
+    "dependencies":
+    [
+      { "id": "core.config", "version": "1.0" }
+    ]
+  ]
+}
 ```
