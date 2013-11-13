@@ -1,8 +1,8 @@
 api.hdkn.net is the API for getting information about releases and plugins. This is the documentation for it.
 
  * [`GET /releases`](api.hdkn.net#list-releases), lists the latest releases of Hadouken.
- * `GET /releases/{version}`, details about the specified release.
- * `GET /plugins`, lists all plugins in the repository along with their latest release.
+ * [`GET /releases/{version}`](api.hdkn.net#release-details), details about the specified release.
+ * [`GET /plugins`](api.hdkn.net#list-plugins), lists all plugins in the repository along with their latest release.
  * `GET /plugins/{id}`, details about the specified plugin, along with its latest releases.
  * `GET /plugins/{id}/{version}`, details about the specific plugin release.
 
@@ -42,4 +42,30 @@ returns
   "changes": "markdown text changelog",
   "notes": "markdown text with release notes"
 }
+```
+
+***
+
+##List plugins
+Get a list of all plugins in the plugin repository.
+
+###Parameters
+ * `?v={version}`, lists all plugins compatible with the Hadouken version specified
+
+###Example
+`GET /plugins`
+`GET /plugins?v=1.2.3`
+
+returns
+```json
+[
+  {
+    "id": "core.web",
+    "version": "1.2.3",
+    "url": "https://url-to-pplugin-package"
+    "author": "Viktor Elofsson <name@domain.com>",
+    "homepage": "http://www.vktr.se",
+    "description": "Short description of the plugin",
+  }
+]
 ```
