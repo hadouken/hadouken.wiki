@@ -82,13 +82,15 @@ returns
   "description": "Short description of plugin.",
   "releases":
   [
-    "version": "1.2.3",
-    "url": "https://url-to-plugin-package.com",
-    "changelog": "Markdown changelog",
-    "dependencies":
-    [
-      { "id": "core.config", "version": "1.0" }
-    ]
+    {
+      "version": "1.2.3",
+      "url": "https://url-to-plugin-package.com",
+      "changelog": "Markdown changelog",
+      "dependencies":
+      [
+        { "id": "core.config", "version": "1.0" }
+      ]
+    }
   ]
 }
 ```
