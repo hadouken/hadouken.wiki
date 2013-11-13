@@ -56,7 +56,7 @@ returns
 [
   {
     "id": "core.web",
-    "version": "1.2.3",
+    "version": "v1.2.3",
     "url": "https://url-to-plugin-package.com",
     "author": "Viktor Elofsson <name@domain.com>",
     "homepage": "http://www.vktr.se",
@@ -82,7 +82,7 @@ returns
   "releases":
   [
     {
-      "version": "1.2.3",
+      "version": "v1.2.3",
       "url": "https://url-to-plugin-package.com"
     }
   ]
@@ -102,12 +102,12 @@ returns
 {
   "id": "core.web",
   "date": 123456789,
-  "version": "1.2.3",
+  "version": "v1.2.3",
   "url": "https://url-to-plugin-package.com",
   "changelog": "Markdown changelog",
   "dependencies":
   [
-    { "id": "core.config", "version": "1.0" }
+    { "id": "core.config", "versions": "1.0" }
   ]
 }
 ```
