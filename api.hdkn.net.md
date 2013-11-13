@@ -62,7 +62,7 @@ returns
   {
     "id": "core.web",
     "version": "1.2.3",
-    "url": "https://url-to-pplugin-package"
+    "url": "https://url-to-pplugin-package",
     "author": "Viktor Elofsson <name@domain.com>",
     "homepage": "http://www.vktr.se",
     "description": "Short description of the plugin",
