@@ -3,8 +3,8 @@ api.hdkn.net is the API for getting information about releases and plugins. This
  * [`GET /releases`](api.hdkn.net#list-releases), lists the latest releases of Hadouken.
  * [`GET /releases/{version}`](api.hdkn.net#release-details), details about the specified release.
  * [`GET /plugins`](api.hdkn.net#list-plugins), lists all plugins in the repository along with their latest release.
- * `GET /plugins/{id}`, details about the specified plugin, along with its latest releases.
- * `GET /plugins/{id}/{version}`, details about the specific plugin release.
+ * [`GET /plugins/{id}`](api.hdkn.net#plugin-details), details about the specified plugin, along with its latest releases.
+ * [`GET /plugins/{id}/{version}`](api.hdkn.net#plugin-release-details), details about the specific plugin release.
 
 ***
 
@@ -39,8 +39,7 @@ returns
   "id": "v1.2.3",
   "date": 1384271864,
   "url": "https://link-to-msi-package.com",
-  "changes": "markdown text changelog",
-  "notes": "markdown text with release notes"
+  "changelog": "markdown text changelog",
 }
 ```
 
@@ -84,13 +83,31 @@ returns
   [
     {
       "version": "1.2.3",
-      "url": "https://url-to-plugin-package.com",
-      "changelog": "Markdown changelog",
-      "dependencies":
-      [
-        { "id": "core.config", "version": "1.0" }
-      ]
+      "url": "https://url-to-plugin-package.com"
     }
+  ]
+}
+```
+
+***
+
+##Plugin release details
+Get details about a specific plugin release.
+
+###Example
+`GET /plugins/core.web/v1.2.3`
+
+returns
+```json
+{
+  "id": "core.web",
+  "date": 123456789,
+  "version": "1.2.3",
+  "url": "https://url-to-plugin-package.com",
+  "changelog": "Markdown changelog",
+  "dependencies":
+  [
+    { "id": "core.config", "version": "1.0" }
   ]
 }
 ```
