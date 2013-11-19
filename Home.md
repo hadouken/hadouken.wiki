@@ -1,2 +1,2 @@
 ###Things of interest
- * [Documentation for api.hdkn.net](api.hdkn.net)
+ * [Documentation for api.hdkn.net](wiki/api.hdkn.net)
