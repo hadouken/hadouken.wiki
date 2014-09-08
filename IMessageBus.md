@@ -8,5 +8,5 @@ Publishes the specified message to any callbacks or handlers listening.
 ### `void Subscribe<T>(Action<T> callback) where T : IMessage`
 Subscribes the specified `callback` to any messages of type `T`.
 
-### void Unsubscribe<T>(Action<T> callback) where T : IMessage
+### `void Unsubscribe<T>(Action<T> callback) where T : IMessage`
 Unsubsribes the specified `callback` to messages of type `T`.
