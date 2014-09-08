@@ -1,2 +1,5 @@
-###Things of interest
- * [Documentation for api.hdkn.net](wiki/api.hdkn.net)
+Welcome to the developer wiki for Hadouken. This is not the [end-user documentation](http://docs.hdkn.net).
+
+## Extensions
+* [[Components|Components]]
+* [[Extension API|Extension API]]
