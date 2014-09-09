@@ -3,3 +3,7 @@ Welcome to the developer wiki for Hadouken. This is not the [end-user documentat
 ## Extensions
 * [[Components|Components]]
 * [[Extension API|Extension API]]
+
+## HTTP API
+* [[Authentication|HTTP authentication]]
+* [[JSONRPC methods]]
