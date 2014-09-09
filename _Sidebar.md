@@ -3,4 +3,4 @@
  * [[Components]]
  * [[Extension API]]
 * HTTP API
- * [[HTTP authentication]]
+ * [[Authentication|HTTP authentication]]
