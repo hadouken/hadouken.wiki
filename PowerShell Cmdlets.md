@@ -3,6 +3,6 @@ Hadouken comes with a bunch of PowerShell Cmdlets. They can be installed from th
 *The Cmdlets are built for PowerShell 4.0.*
 
 ## Cmdlets
-* [[Add-Torrent]]
-* [[Get-AccessToken]]
-* [[Get-Torrents]]
+* [[Add-Torrent|PowerShell-Add-Torrent]]
+* [[Get-AccessToken|PowerShell-Get-AccessToken]]
+* [[Get-Torrents|PowerShell-Get-Torrents]]
