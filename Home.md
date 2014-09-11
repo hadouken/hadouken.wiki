@@ -7,3 +7,6 @@ Welcome to the developer wiki for Hadouken. This is not the [end-user documentat
 ## HTTP API
 * [[Authentication|HTTP authentication]]
 * [[JSONRPC methods]]
+
+## Tools
+* [[PowerShell Cmdlets]]
