@@ -8,12 +8,12 @@ All Cmdlets needs an *access token* to properly function. This token can be retr
 ### Retrieving an access token and listing torrents
 
 ```
-PS> $token = Get-AccessToken -Url http://localhost:7890 -UserName myuser -Password mypassword
+PS> $token = Get-AccessToken -Url http://localhost:7890 -UserName myuser
 PS> Get-Torrents $token
 
-Name                 Size
-----                 ----
-Torrent name         102400
+Name                       Size
+----                       ----
+Torrent name             102400
 ```
 
 ## Cmdlets
