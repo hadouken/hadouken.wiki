@@ -1,4 +1,4 @@
-Welcome to the developer wiki for Hadouken. This is not the [end-user documentation](http://docs.hdkn.net).
+Welcome to the wiki for Hadouken.
 
 ## Getting started
 * [[First steps|First steps]]
