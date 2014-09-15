@@ -1,6 +1,9 @@
 * [[Home]]
 * Getting started
  * [[First steps]]
+* Configuration
+ * [[AutoAdd|Configuring AutoAdd]]
+ * [[AutoMove|Configuring AutoMove]]
 * Creating extensions
  * [[Components]]
  * [[Extension API]]
