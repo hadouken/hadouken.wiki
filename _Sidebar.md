@@ -1,5 +1,7 @@
 * [[Home]]
-* Extensions
+* Getting started
+ * [[First steps]]
+* Creating extensions
  * [[Components]]
  * [[Extension API]]
 * HTTP API
