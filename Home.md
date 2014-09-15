@@ -4,13 +4,13 @@ Welcome to the wiki for Hadouken.
 * [[First steps|First steps]]
 
 ## Configuration
-* [[Configuring AutoAdd]]
-* [[Configuring AutoMove]]
-* [[Configuring Mailer]]
-* [[Configuring Pushalot]]
-* [[Configuring Pushbullet]]
-* [[Configuring Pushover]]
-* [[Configuring Rss]]
+* [[AutoAdd|Configuring AutoAdd]]
+* [[AutoMove|Configuring AutoMove]]
+* [[Mailer|Configuring Mailer]]
+* [[Pushalot|Configuring Pushalot]]
+* [[Pushbullet|Configuring Pushbullet]]
+* [[Pushover|Configuring Pushover]]
+* [[Rss|Configuring Rss]]
 
 ## Creating extensions
 * [[Components|Components]]
