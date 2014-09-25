@@ -4,6 +4,7 @@
 * Configuration
  * [[AutoAdd|Configuring AutoAdd]]
  * [[AutoMove|Configuring AutoMove]]
+ * [[Kodi/XBMC|Configuring Kodi/XBMC]]
 * Creating extensions
  * [[Components]]
  * [[Extension API]]
