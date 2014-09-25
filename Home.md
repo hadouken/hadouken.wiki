@@ -6,6 +6,7 @@ Welcome to the wiki for Hadouken.
 ## Configuration
 * [[AutoAdd|Configuring AutoAdd]]
 * [[AutoMove|Configuring AutoMove]]
+* [[Kodi/XBMC|Configuring Kodi/XBMC]]
 * [[Mailer|Configuring Mailer]]
 * [[Pushalot|Configuring Pushalot]]
 * [[Pushbullet|Configuring Pushbullet]]
