@@ -11,5 +11,6 @@
 * HTTP API
  * [[Authentication|HTTP authentication]]
  * [[JSONRPC methods]]
+ * [[Streaming events]]
 * Tools
  * [[PowerShell Cmdlets]]
