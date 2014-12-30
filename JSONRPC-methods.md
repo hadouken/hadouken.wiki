@@ -27,8 +27,8 @@ Returns a list of all torrents in Hadouken.
 #### `torrents.getByInfoHash(string infoHash)`
 Returns the specific torrent identified by the provided `infoHash`.
 
-#### `torrents.addFile(string base64EncodedTorrentFile, string savePath, string label)`
-Adds the provided torrent file to Hadouken, sets a label and downloads it to `savePath`. To use the default save path, send an empty string.
+#### `torrents.addFile(string base64EncodedTorrentFile, object parameters)`
+Adds the provided torrent file to Hadouken with the specified parameters. To see which parameters are available, check [TorrentParameters.cs](https://github.com/hadouken/hadouken/blob/develop/src/Core/Hadouken.Core/Services/Models/TorrentParameters.cs).
 
 #### `torrents.pause(string infoHash)`
 Pauses the torrent specified by `infoHash`.
