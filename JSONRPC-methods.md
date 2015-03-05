@@ -1,43 +1,23 @@
-Hadouken comes with a built-in [JSONRPC](http://www.jsonrpc.org/specification) server to allow anyone with an access token to interact with it. To acquire an access token, see [[HTTP authentication]].
+Hadouken comes with a built-in [JSONRPC](http://www.jsonrpc.org/specification) server to allow authenticated users to control almost every aspect of it. To learn more about JSONRPC, please read the specification. Examples requests and responses do not include the JSONRPC metadata, they only show request and response data.
 
-## Core methods
-These methods are always available and are a part of the Hadouken core.
+## Core
 
-#### `config.getMany(string section)`
-Returns a dictionary of key/values where the key starts with the specified `section`, eg. `bt.`.
+* [[core.getSystemInfo|JSONRPC-methods-core.getSystemInfo]]
 
-#### `config.setMany(object items)`
-Sets many key/values at the same time, each one specified by the key/value in the object.
+## Session
 
-#### `extensions.getAll`
-Returns a list of objects each representing an available extension.
+* `session.addTorrentFile`
+* `session.addTorrentUri`
+* `session.getProxy`
+* `session.getStatus`
+* `session.getTorrents`
+* `session.removeTorrent`
+* `session.setProxy`
 
-#### `extensions.disable(string extensionId)`
-Disables the extension specified by `extensionId`.
+## Torrent
 
-#### `extensions.enable(string extensionId)`
-Enables the extension specified by `extensionId`.
-
-#### `logging.getEntries`
-Returns a list of the log entries written since Hadouken started (*not* since installed).
-
-#### `torrents.getAll`
-Returns a list of all torrents in Hadouken.
-
-#### `torrents.getByInfoHash(string infoHash)`
-Returns the specific torrent identified by the provided `infoHash`.
-
-#### `torrents.addFile(string base64EncodedTorrentFile, object parameters)`
-Adds the provided torrent file to Hadouken with the specified parameters. To see which parameters are available, check [TorrentParameters.cs](https://github.com/hadouken/hadouken/blob/develop/src/Core/Hadouken.Core/Services/Models/TorrentParameters.cs).
-
-#### `torrents.pause(string infoHash)`
-Pauses the torrent specified by `infoHash`.
-
-#### `torrents.resume(string infoHash)`
-Resumes the torrent specified by `infoHash`.
-
-#### `torrents.remove(string infoHash, bool removeData)`
-Removes the torrent specified by `infoHash` and optionally removes any downloaded data as well.
-
-#### `torrents.move(string infoHash, string destination, bool overwriteExisting)`
-Moves the torrent specified by `infoHash` to the specified `destination`, optionally overwriting existing files.
+* `torrent.getFiles`
+* `torrent.getPeers`
+* `torrent.moveStorage`
+* `torrent.pause`
+* `torrent.resume`
