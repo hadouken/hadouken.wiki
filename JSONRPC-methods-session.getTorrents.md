@@ -25,8 +25,8 @@ An object hash with all torrents in the session. The key is the torrents hex-enc
     "downloadRate": 0, // <number>, the download speed for this torrent
     "infoHash": "c346a5e85815f36ff30893d3c5e3a472f4a65665", // <string>, the torrents hex-encoded info hash
     "name": "debian-7.8.0-amd64-netinst.iso", // <string>, the name of the torrent
-    "numPeers": 0, // <int>, the number of connected peers (non-seeders)
-    "numSeeds": 0, // <int>, the number of connected seeds
+    "numPeers": 0, // <number>, the number of connected peers (non-seeders)
+    "numSeeds": 0, // <number>, the number of connected seeds
     "progress": 1, // <number>, a floating point value between 0-1 representing the progress
     "savePath": "C:\\Downloads", // <string>, the save path
     "state": 5, // <number> the torrent state
