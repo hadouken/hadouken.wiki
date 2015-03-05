@@ -6,7 +6,7 @@ Hadouken comes with a built-in [JSONRPC](http://www.jsonrpc.org/specification) s
 
 ## Session
 
-* `session.addTorrentFile`
+* [[session.addTorrentFile|JSONRPC-methods-session.addTorrentFile]]
 * `session.addTorrentUri`
 * `session.getProxy`
 * `session.getStatus`
