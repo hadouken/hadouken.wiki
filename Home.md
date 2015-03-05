@@ -13,14 +13,5 @@ Welcome to the wiki for Hadouken.
 * [[Pushover|Configuring Pushover]]
 * [[Rss|Configuring Rss]]
 
-## Creating extensions
-* [[Components|Components]]
-* [[Extension API|Extension API]]
-
-## HTTP API
-* [[Authentication|HTTP authentication]]
-* [[JSONRPC methods]]
-* [[Streaming events]]
-
-## Tools
-* [[PowerShell Cmdlets]]
+## JSONRPC API
+* [[Methods|JSONRPC-Methods]]
