@@ -19,5 +19,5 @@ Hadouken comes with a built-in [JSONRPC](http://www.jsonrpc.org/specification) s
 * `torrent.getFiles`
 * `torrent.getPeers`
 * `torrent.moveStorage`
-* `torrent.pause`
+* [[torrent.pause|JSONRPC-methods-torrent.pause]]
 * `torrent.resume`
