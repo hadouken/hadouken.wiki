@@ -4,4 +4,7 @@ Welcome to the wiki for Hadouken.
 * [[First steps|First steps]]
 
 ## HTTP API
-* [[JSONRPC methods|JSONRPC-Methods]]
+ * [[Configuring SSL|HTTP configure SSL]]
+ * [[Authentication|HTTP authentication]]
+ * [[JSONRPC methods]]
+ * [[Streaming events]]
