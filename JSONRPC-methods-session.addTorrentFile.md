@@ -10,9 +10,11 @@ The method takes two parameters, the first is a base64 encoded string of the `.t
 
 ```js
 [
-  "...", // <string>, base64-encoded data
+  // Base64 encoded data
+  "...",
   {
-    "savePath": "C:\\Downloads" // <string>, where to save the downloaded data
+    // The optional save path for this torrent
+    "savePath": "C:\\Downloads"
   }
 ]
 ```
