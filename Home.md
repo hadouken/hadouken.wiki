@@ -1,7 +1,7 @@
 Welcome to the wiki for Hadouken.
 
 ## Getting started
-* [[First steps|First steps]]
+* [[Windows|Getting started on Windows]]
 
 ## HTTP API
  * [[Configuring SSL|HTTP configure SSL]]
