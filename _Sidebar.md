@@ -1,6 +1,6 @@
 * [[Home]]
 * Getting started
- * [[First steps]]
+ * [[Windows|Getting started on Windows]]
 * HTTP API
  * [[Configuring SSL|HTTP configure SSL]]
  * [[Authentication|HTTP authentication]]
